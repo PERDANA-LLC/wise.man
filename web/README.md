@@ -27,6 +27,10 @@ Settings (optional): `DATABASE_URL` (Postgres), `WISEMAN_STUDIES_SRC` (sola.scri
 
 Build passes. In the browser: sign up with the test account, studies list and search ("grace" finds 8), reader for study 1 lesson 2 and study 108, mark finished, save a note, dashboard shows both.
 
+## Public repo and Vercel
+
+Public repo: https://github.com/PERDANA-LLC/wise.man (update with `../publish-public.sh "message"`). It carries web/content, so Vercel builds without sola.scriptura. Vercel: import the repo, Root Directory `web`, add Neon Postgres (sets `DATABASE_URL`), deploy.
+
 ## Not built yet
 
 Hosting (Vercel and Neon, needs Thomas's OK and accounts), email verification and password reset, payments, class or church dashboards.
