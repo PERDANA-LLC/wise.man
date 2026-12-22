@@ -1,6 +1,6 @@
 {
  "source": "Projects/sola.scriptura",
- "exported": "2026-12-18",
+ "exported": "2026-12-22",
  "studies": [
   {
    "n": 1,
@@ -6006,6 +6006,112 @@
      "group": "",
      "title": "KJV Zero to Hero: The Lamb Slain from the Foundation of the World. Student and Teacher Guide and Workbook",
      "words": 42850,
+     "levels": [
+      {
+       "n": 0,
+       "name": "Start Here",
+       "slug": "level-0-start-here"
+      },
+      {
+       "n": 1,
+       "name": "See It",
+       "slug": "level-1-see-it"
+      },
+      {
+       "n": 2,
+       "name": "Know It",
+       "slug": "level-2-know-it"
+      },
+      {
+       "n": 3,
+       "name": "Dig",
+       "slug": "level-3-dig"
+      },
+      {
+       "n": 4,
+       "name": "Apply and Teach",
+       "slug": "level-4-apply-and-teach"
+      },
+      {
+       "n": 5,
+       "name": "Theology",
+       "slug": "level-5-theology"
+      },
+      {
+       "n": 6,
+       "name": "Teach It",
+       "slug": "level-6-teach-it"
+      }
+     ],
+     "quizzes": [
+      {
+       "id": "quiz-1",
+       "title": "Quiz 1. Level 1",
+       "count": 10,
+       "keyed": 10
+      },
+      {
+       "id": "quiz-2",
+       "title": "Quiz 2. Level 2",
+       "count": 10,
+       "keyed": 10
+      },
+      {
+       "id": "quiz-3",
+       "title": "Quiz 3. Level 3",
+       "count": 10,
+       "keyed": 10
+      },
+      {
+       "id": "quiz-4",
+       "title": "Quiz 4. Level 4",
+       "count": 10,
+       "keyed": 10
+      },
+      {
+       "id": "quiz-5",
+       "title": "Quiz 5. Level 5",
+       "count": 10,
+       "keyed": 10
+      },
+      {
+       "id": "quiz-6",
+       "title": "Quiz 6. Level 6",
+       "count": 10,
+       "keyed": 10
+      },
+      {
+       "id": "test-1",
+       "title": "Test 1. Levels 1 to 3",
+       "count": 25,
+       "keyed": 25
+      },
+      {
+       "id": "test-2",
+       "title": "Test 2. Levels 4 to 6",
+       "count": 25,
+       "keyed": 25
+      },
+      {
+       "id": "final-exam",
+       "title": "Final Exam: 60 Questions, 2 Essays, Teach-Back",
+       "count": 60,
+       "keyed": 60
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "n": 109,
+   "title": "KJV Zero to Hero: The Thief and the Two Lies. Student and Teacher Guide and Workbook",
+   "docs": [
+    {
+     "i": 1,
+     "file": "KJV_Zero_to_Hero_The_Thief_and_the_Two_Lies.md",
+     "group": "",
+     "title": "KJV Zero to Hero: The Thief and the Two Lies. Student and Teacher Guide and Workbook",
+     "words": 36470,
      "levels": [
       {
        "n": 0,

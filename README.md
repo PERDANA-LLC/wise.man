@@ -8,9 +8,14 @@ The Zero to Hero studies also have scored quizzes: Quizzes 1 to 6, Tests 1 and 2
 
 The same studies are also published one per site at https://github.com/PERDANA-LLC (sola.scriptura.1 to sola.scriptura.108).
 
+## The website
+
+https://perdana-llc.github.io/wise.man/ is the GitHub Pages version (static, in `docs/`), built like the Wise AI site: no accounts; finished lessons, notes and quiz scores are kept in the visitor's own browser. Rebuild it after new studies with `npm run pages` in `web/`, then commit `docs/`.
+
 ## What is here
 
-- `web/`: the Wise Man web app (Next.js). See `web/README.md`.
+- `docs/`: the GitHub Pages site (made by `web/scripts/build-pages.mts`).
+- `web/`: the Wise Man web app (Next.js, with accounts). See `web/README.md`.
 - `web/content/`: the studies, quizzes and Level lists the app reads (`studies.json`, `studies/<n>/<i>.md`, `studies/<n>/<i>.quiz.json`).
 - `tools/export_studies.py`: the script that makes `web/content` from the Sola Scriptura study folders.
 

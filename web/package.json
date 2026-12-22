@@ -6,7 +6,8 @@
     "dev": "node scripts/copy-content.mjs && next dev -p 3300",
     "prebuild": "node scripts/copy-content.mjs",
     "build": "next build",
-    "start": "next start -p 3300"
+    "start": "next start -p 3300",
+    "pages": "node --experimental-strip-types --no-warnings scripts/build-pages.mts"
   },
   "keywords": [],
   "author": "",
